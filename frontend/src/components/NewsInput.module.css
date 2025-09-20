@@ -1,0 +1,85 @@
+.inputCard {
+  background: #e8f5e9;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(67,160,71,0.08);
+  padding: 24px 20px 20px 20px;
+  margin-bottom: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.inputLabel {
+  font-size: 1.1rem;
+  color: #388e3c;
+  font-weight: 500;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.fileInputContainer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  margin-bottom: 15px; /* Space between file input and upload button */
+}
+
+.fileInput {
+  flex-grow: 1;
+  padding: 10px;
+  border: 1px solid #bdbdbd;
+  border-radius: 8px;
+  background-color: #f1f8e9;
+  cursor: pointer;
+}
+
+.fileInput::-webkit-file-upload-button {
+  background: linear-gradient(90deg, #43a047 0%, #388e3c 100%);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.fileInput::-webkit-file-upload-button:hover {
+  background: linear-gradient(90deg, #388e3c 0%, #43a047 100%);
+}
+
+.fileNameDisplay {
+  flex-grow: 1;
+  padding: 10px;
+  border: 1px solid #bdbdbd;
+  border-radius: 8px;
+  background-color: #f1f8e9;
+  color: #555;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.uploadButton {
+  padding: 10px 24px;
+  background: linear-gradient(90deg, #2196f3 0%, #1976d2 100%); /* Blue color for upload */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  box-shadow: 0 2px 8px rgba(33,150,243,0.08);
+  transition: background 0.2s;
+}
+
+.uploadButton:hover {
+  background: linear-gradient(90deg, #1976d2 0%, #2196f3 100%);
+}
+
+.uploadButton:disabled {
+  background: #cccccc;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+

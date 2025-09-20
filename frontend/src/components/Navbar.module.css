@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+.navbar {
+  background: linear-gradient(90deg, #43a047 0%, #388e3c 100%);
+  color: #fff;
+  padding: 20px 24px; /* Adjusted padding */
+  box-shadow: 0 2px 8px rgba(67,160,71,0.08);
+  margin-bottom: 32px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px; /* Same as main content */
+  margin: 5px auto 32px auto; /* Centered with bottom margin */
+  border-radius: 30px; /* Added border-radius */
+}
+
+.navbarBrand .navbarTitle {
+  font-size: 1.8rem;
+  font-weight: 300;
+  letter-spacing: 1.5px;
+  text-decoration: none;
+  color: #fff;
+  position: relative;
+  display: inline-block;
+  padding-left: 10px;
+  font-style: italic; /* Make title italic */
+}
+
+.animatedTitle {
+  animation: fadeInUp 1s ease-out forwards; /* Changed animation to fadeInUp */
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.navbarNav {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+.navItem {
+  margin-left: 25px;
+}
+
+.navLink {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: 600;
+  transition: color 0.3s ease-in-out;
+}
+
+.navLink:hover {
+  color: #c8e6c9;
+}
