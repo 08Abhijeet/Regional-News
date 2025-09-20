@@ -9,7 +9,7 @@ const Navbar = () => {
       </div>
       <ul className={styles.navbarNav}>
         <li className={styles.navItem}><a href="#" className={styles.navLink}>Home</a></li>
-        <li className={styles.navItem}><a href="#" className={styles.navLink}>About</a></li>
+        <li className={styles.navItem}><a href="#" className={styles.navLink}>Aboutt</a></li>
       </ul>
     </nav>
   );
